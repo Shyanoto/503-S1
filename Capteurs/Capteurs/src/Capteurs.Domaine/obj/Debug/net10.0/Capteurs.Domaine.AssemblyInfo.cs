@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Capteurs.Domaine")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+770210d7566126cccb19f628a2f8834e635fb2fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("Capteurs.Domaine")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Capteurs.Domaine")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

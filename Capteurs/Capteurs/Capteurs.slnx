@@ -2,4 +2,8 @@
   <Folder Name="/src/">
     <Project Path="src/Capteurs.Domaine/Capteurs.Domaine.csproj" />
   </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/01-Etape1-Constructeur/">
+    <Project Path="tests/01-Etape1-Constructeur/Etape1.Constructeur.Tests.csproj" />
+  </Folder>
 </Solution>

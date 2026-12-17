@@ -1,0 +1,12 @@
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\bin\Debug\net10.0\Capteurs.Domaine.deps.json
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\bin\Debug\net10.0\Capteurs.Domaine.dll
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\bin\Debug\net10.0\Capteurs.Domaine.pdb
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.AssemblyInfoInputs.cache
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.AssemblyInfo.cs
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.csproj.CoreCompileInputs.cache
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.sourcelink.json
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.dll
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\refint\Capteurs.Domaine.dll
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\Capteurs.Domaine.pdb
+C:\Users\TOF INFORMATIQUE\dev-CSharp\503-S1\Capteurs\Capteurs\src\Capteurs.Domaine\obj\Debug\net10.0\ref\Capteurs.Domaine.dll
