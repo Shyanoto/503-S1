@@ -6,4 +6,7 @@
   <Folder Name="/tests/01-Etape1-Constructeur/">
     <Project Path="tests/01-Etape1-Constructeur/Etape1.Constructeur.Tests.csproj" />
   </Folder>
+  <Folder Name="/tests/02-Etape2-Releves/">
+    <Project Path="tests/02-Etape2-Releves/Etape2.Releves.Tests.csproj" />
+  </Folder>
 </Solution>
